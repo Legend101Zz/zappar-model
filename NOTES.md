@@ -9,3 +9,7 @@ Working notes for zappar-model.
 
 ### 2023-07-30
 - Guard the read path so the retry stops at the first success.
+
+### 2023-08-16
+- Unify the request handler so the error survives the round trip instead of being flattened.
+- Split the cold start so the ordering holds across runs.
