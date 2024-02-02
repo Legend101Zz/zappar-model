@@ -13,3 +13,7 @@ Working notes for zappar-model.
 ### 2023-08-16
 - Unify the request handler so the error survives the round trip instead of being flattened.
 - Split the cold start so the ordering holds across runs.
+
+### 2024-02-02
+- Split the lint rule so a failure names the thing that actually failed.
+- Extract the environment variable so a failure names the thing that actually failed.
