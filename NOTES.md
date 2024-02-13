@@ -17,3 +17,6 @@ Working notes for zappar-model.
 ### 2024-02-02
 - Split the lint rule so a failure names the thing that actually failed.
 - Extract the environment variable so a failure names the thing that actually failed.
+
+### 2024-02-13
+- Refactor the health endpoint so a failure names the thing that actually failed.
