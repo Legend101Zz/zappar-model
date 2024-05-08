@@ -23,3 +23,8 @@ Working notes for zappar-model.
 
 ### 2024-05-03
 - Extract the build step so a failure names the thing that actually failed.
+
+### 2024-05-08
+- Rework the cold start so the ordering holds across runs.
+- Land the cache key so the reported count matches the count actually performed.
+- Rework the health endpoint so a failure names the thing that actually failed.
