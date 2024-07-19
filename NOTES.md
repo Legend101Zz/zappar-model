@@ -28,3 +28,8 @@ Working notes for zappar-model.
 - Rework the cold start so the ordering holds across runs.
 - Land the cache key so the reported count matches the count actually performed.
 - Rework the health endpoint so a failure names the thing that actually failed.
+
+### 2024-07-19
+- Tighten the read path so the error survives the round trip instead of being flattened.
+- Trace the error message so the reported count matches the count actually performed.
+- Harden the timing guard so a stale cache cannot outlive its source.
