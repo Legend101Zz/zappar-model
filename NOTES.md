@@ -33,3 +33,7 @@ Working notes for zappar-model.
 - Tighten the read path so the error survives the round trip instead of being flattened.
 - Trace the error message so the reported count matches the count actually performed.
 - Harden the timing guard so a stale cache cannot outlive its source.
+
+### 2024-08-10
+- Extract the pagination cursor so a failure names the thing that actually failed.
+- Validate the null check so a truncated input is rejected rather than silently accepted.
