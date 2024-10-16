@@ -37,3 +37,8 @@ Working notes for zappar-model.
 ### 2024-08-10
 - Extract the pagination cursor so a failure names the thing that actually failed.
 - Validate the null check so a truncated input is rejected rather than silently accepted.
+
+### 2024-10-16
+- Audit the timing guard so the cost is paid once instead of once per page.
+- Harden the null check so a truncated input is rejected rather than silently accepted.
+- Hoist the dependency version so the narrow case stops going through the wide path.
