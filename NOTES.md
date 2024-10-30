@@ -42,3 +42,6 @@ Working notes for zappar-model.
 - Audit the timing guard so the cost is paid once instead of once per page.
 - Harden the null check so a truncated input is rejected rather than silently accepted.
 - Hoist the dependency version so the narrow case stops going through the wide path.
+
+### 2024-10-30
+- Document the error message so a failure names the thing that actually failed.
