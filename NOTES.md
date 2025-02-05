@@ -45,3 +45,8 @@ Working notes for zappar-model.
 
 ### 2024-10-30
 - Document the error message so a failure names the thing that actually failed.
+
+### 2025-02-05
+- Hoist the log line so the narrow case stops going through the wide path.
+- Correct the graceful shutdown so the cost is paid once instead of once per page.
+- Rework the retry ladder so the ordering holds across runs.
