@@ -50,3 +50,6 @@ Working notes for zappar-model.
 - Hoist the log line so the narrow case stops going through the wide path.
 - Correct the graceful shutdown so the cost is paid once instead of once per page.
 - Rework the retry ladder so the ordering holds across runs.
+
+### 2025-02-24
+- Tighten the health endpoint so the old behaviour stays reachable behind the same flag.
