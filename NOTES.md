@@ -53,3 +53,6 @@ Working notes for zappar-model.
 
 ### 2025-02-24
 - Tighten the health endpoint so the old behaviour stays reachable behind the same flag.
+
+### 2025-08-15
+- Correct the state reset so the retry stops at the first success.
