@@ -56,3 +56,6 @@ Working notes for zappar-model.
 
 ### 2025-08-15
 - Correct the state reset so the retry stops at the first success.
+
+### 2025-09-15
+- Land the config loader so the reported count matches the count actually performed.
